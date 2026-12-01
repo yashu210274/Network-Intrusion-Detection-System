@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-01T10:00:00.000000+0000","event_type":"alert","src_ip":"192.168.56.10","src_port":43210,"dest_ip":"192.168.56.20","dest_port":80,"proto":"TCP","alert":{"signature":"CodeAlpha: suspicious HTTP URI keyword","severity":2}}
+{"timestamp":"2026-12-01T10:01:00.000000+0000","event_type":"alert","src_ip":"192.168.56.11","src_port":43100,"dest_ip":"192.168.56.20","dest_port":22,"proto":"TCP","alert":{"signature":"CodeAlpha: possible SYN scan","severity":2}}
